@@ -1,0 +1,22 @@
+{
+	"author": "Alberto Wollmann Dietrich",
+	"city": "Farroupilha",
+	"country": "Brazil",
+	"description": "The long circuit: the whole track, the inner loop and both hairpins, from the grid down the start straight. The kart track of the Farroupilha Kart Clube.",
+	"geotags": [
+		"-29.206716",
+		"-51.349896"
+	],
+	"length": "892",
+	"name": "Techspeed Farroupilha Long",
+	"pitboxes": "20",
+	"run": "clockwise",
+	"tags": [
+		"Brazil",
+		"circuit",
+		"gokart"
+	],
+	"year": "2026",
+	"width": "7",
+	"version": "0.1.0"
+}

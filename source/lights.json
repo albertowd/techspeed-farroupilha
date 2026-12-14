@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "night": {
+  "lights": [
+   20.0,
+   12.0
+  ],
+  "materials": [
+   16.0,
+   4.0
+  ]
+ },
+ "series": {},
+ "lights": [],
+ "screens": []
+}

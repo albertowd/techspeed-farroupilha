@@ -1,0 +1,22 @@
+{
+	"author": "Alberto Wollmann Dietrich",
+	"city": "Farroupilha",
+	"country": "Brazil",
+	"description": "The short circuit: the outer loop, from the painted grid on the east straight. The kart track of the Farroupilha Kart Clube.",
+	"geotags": [
+		"-29.206716",
+		"-51.349896"
+	],
+	"length": "481",
+	"name": "Techspeed Farroupilha Short",
+	"pitboxes": "20",
+	"run": "clockwise",
+	"tags": [
+		"Brazil",
+		"circuit",
+		"gokart"
+	],
+	"year": "2026",
+	"width": "7",
+	"version": "0.1.0"
+}
