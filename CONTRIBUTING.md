@@ -33,8 +33,9 @@ kerbs.
 | `source/textures/ground_covers.png` | The map retouched by hand, the club's lawn and its bare earth painted clear of shadows: where the build reads what is grass and what is earth (the track file's `ground.covers`). Only the generated ground uses it; the editor shows the map. |
 | `source/surfaces.json`, `source/lights.json` | What each kind of ground is like to drive on, and the track's own lights: as Techspeed Tarumã's. |
 | `source/track/` | The rest of the track as it ships in Assetto Corsa: layouts, ui, the Custom Shaders Patch's own settings and README. The build copies it into the track. |
-| `docs/` | The README's renders in `renders` (used on the overtake.gg page too), and the track and objects maps, once the track has them. |
-| `tools/` | The tools beside the editor: the maps, the far land, the logos and the README's renders. See [The tools](#the-tools). |
+| `docs/` | The README's renders in `renders` and its screenshots from the games in `screens` (used on the overtake.gg page too), the repository's picture on GitHub in `social_preview.jpg`, and the track and objects maps. |
+| `overtake/OVERTAKE.md` | The overtake.gg description, to paste into its page. |
+| `tools/` | The tools beside the editor: the maps, the far land, the logos, the README's renders and the social preview. See [The tools](#the-tools). |
 | `.github/workflows/` | The Release action: lints the tools, then builds Assetto Corsa and BeamNG.drive with a release of the editor. |
 | `pyproject.toml`, `.pre-commit-config.yaml` | The tools' lint, Ruff, and the hook that runs it before every commit. See [Linting and SonarQube](#linting-and-sonarqube). |
 | `docker-compose.yml`, `sonar-project.properties` | A SonarQube server on this machine, to scan the tools' code. |
@@ -99,6 +100,7 @@ py -3.13 -m venv .venv
 | `python tools/far_land.py heights\|google\|esri ...` | Fetches the far land's heights (Google Elevation) or a photo of it (Google's satellite, Esri World Imagery) over a square round the origin, as the editor's terrain reads them; Google's need a Google Maps API key in `GOOGLE_API_KEY`. Its docstring has the commands that fetched Tarumã's, as an example. |
 | `python tools/plant_woods.py [--dry] [--picture out.jpg]` | Plants the woods where the satellite picture has them, out to 350 m from the track's roads, off the roads, the streets, the objects and the buildings, into `track.json`'s `trees`; the trees already there stay, so running it again only fills gaps. `--dry` plants nothing, `--picture` draws them over the picture to check. |
 | `python tools/techspeed_brand.py` | Writes the Techspeed logos in `source/track/ui` (`icon.png`, `logo.png`); `banner <name> ...` draws a banner's lettering. |
+| `python tools/social_preview.py <picture> [--x 0.5]` | Makes `docs/social_preview.jpg`, the repository's picture on GitHub (1280 by 640), from a render or a screenshot of the track (`docs/renders/1-overview.jpg` for now): cut to it, with the Techspeed badge and the club's name across its foot. |
 | `node tools/readme_renders/render.mjs` | Renders `docs/renders` again with the editor's own renderer, in its Electron, with the editor beside this repository (`../top-race-editor`, its packages installed): the whole circuit, the grid and the paddock, from the first layout of `track.json` (or the one `MAIN_LAYOUT` names). |
 
 `tools/kn5io.py` reads the build's kn5 models for the maps. The tools are Techspeed Tarumã's (and, before it, Techspeed
@@ -169,8 +171,12 @@ Every release follows the rules in steps 1, 3 and 4; don't tag until they all ho
    `node tools/readme_renders/render.mjs` renders `docs/renders`, `python tools/track_map.py` and
    `python tools/objects_map.py` draw the maps, and `python tools/techspeed_brand.py` writes the logos in
    `source/track/ui`; the layouts' previews and outlines come from the editor's build. `docs/social_preview.jpg` (the
-   repository's picture on GitHub) is made by hand: make it again if the track in it changed. Upload the new social
-   preview to GitHub (Settings, Social preview) and the new renders to overtake.gg.
+   repository's picture on GitHub) comes from the overview render: `python tools/social_preview.py
+   docs/renders/1-overview.jpg` makes it again. Upload the new social preview to GitHub (Settings, Social preview) and
+   the new renders to overtake.gg. The screenshots in `docs/screens` are frames of Techspeed Kart's video recordings
+   (its `tools/video_record.py`, with its `video/farroupilha.toml`), their HDR tone mapped to SDR (ffmpeg's
+   `zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv`):
+   take them again when their part of the track changed.
 4. **Revise every document.** Read `README.md`, `CONTRIBUTING.md`, `TODO.md`, the track's own
    `source/track/README.md` and `overtake/OVERTAKE.md` (its `Version:` line too; written for the first release, as
    Techspeed Tarumã's) through against the release and fix what is stale: layouts, features, figures, file names,

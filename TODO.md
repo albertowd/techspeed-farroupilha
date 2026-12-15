@@ -10,7 +10,6 @@ is done.
 - The club's name and badge along the pit terrace's edge, and the stair from its roof up the hill.
 - The flags, signs and banners round the paddock.
 - Techspeed's banners with FARROUPILHA on them, as at Tarumã.
-- Renders for the README and the overtake.gg page.
 - AI lines recorded from a driven lap, not generated from the track's shape.
 
 ### rFactor 2

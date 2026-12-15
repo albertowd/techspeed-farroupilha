@@ -2,29 +2,58 @@
 
 <img src="source/track/ui/logo.png" alt="Techspeed, kart equipment" width="300">
 
-The kart track of the Farroupilha Kart Clube, in Farroupilha, Brazil, being made with the Top Race Editor for Assetto
-Corsa and BeamNG.drive, on the real ground's heights, as Techspeed Tarumã and Techspeed Velopark are.
-
-**Not released yet.** The track has its roads, kerbs, two layouts, the paddock, the woods and the city's streets round
-it; its far land and banners are still to come (see the [TODO](TODO.md)). Once it is released, it will be on
+The kart track of the Farroupilha Kart Clube, in Farroupilha, Brazil, made with the Top Race Editor for Assetto Corsa
+and BeamNG.drive: two layouts on the real ground's heights, measured from a drone's video, with the pit building, the
+office and the judges' cabin where they are, and the city's streets round it. Download it from
 [GitHub's releases](https://github.com/albertowd/techspeed-farroupilha/releases).
+
+## Video
+
+[![Techspeed Kart 0.3.1 at Techspeed Farroupilha 0.1.0](https://img.youtube.com/vi/hXWJ3NdoS2M/hqdefault.jpg)](https://youtu.be/hXWJ3NdoS2M)
+
+The Techspeed Kart 0.3.1 at Techspeed Farroupilha 0.1.0, [on YouTube](https://youtu.be/hXWJ3NdoS2M).
+
+## Renders
+
+The track as the Top Race Editor renders it from the Assetto Corsa build, the same in every game.
+
+[![The whole circuit from above](docs/renders/1-overview.jpg)](docs/renders/1-overview.jpg)
+
+| | |
+|---|---|
+| [![The grid from behind](docs/renders/2-grid.jpg)](docs/renders/2-grid.jpg) | [![The start, the grid and the pit terrace from turn 1](docs/renders/3-paddock.jpg)](docs/renders/3-paddock.jpg) |
+| The grid down the east straight, from behind | The start, the grid and the pit terrace from turn 1 |
+
+### Screenshots
+
+In the games, from 0.1.0 (frames of the video above):
+
+| Assetto Corsa | BeamNG.drive |
+|---|---|
+| ![The start at night in Assetto Corsa](docs/screens/ac/1-start-night.jpg) | ![The start at night in BeamNG.drive](docs/screens/beamng/2-start-night.jpg) |
+| ![The track from above in Assetto Corsa](docs/screens/ac/2-overview.jpg) | ![The track from above in BeamNG.drive](docs/screens/beamng/1-overview.jpg) |
 
 ## Layouts
 
-| Layout | Length | Grid |
-|---|---|---|
-| Long | 892 m, the whole track, clockwise | 34 karts in two columns down the start straight |
-| Short | 481 m, the outer loop, clockwise | 34 karts in two columns down the start straight |
+| Layout | Length | Direction | Max karts |
+|---|---|---|---|
+| Techspeed Farroupilha Long | 892 m | Clockwise | 34 |
+| Techspeed Farroupilha Short | 481 m | Clockwise | 34 |
+
+The Long is the whole track, with the inner loop and both hairpins; the Short is the outer loop. Both start from the
+same grid, 34 karts in two columns down the east straight.
 
 ## Download
 
-When it is released, from [GitHub's releases](https://github.com/albertowd/techspeed-farroupilha/releases):
+Download the latest version from [GitHub's releases](https://github.com/albertowd/techspeed-farroupilha/releases):
 
 - `techspeed_farroupilha_ac.7z` for Assetto Corsa;
 - `techspeed_farroupilha_beamng.zip` for BeamNG.drive.
 
-They will have the same names in every version, so a new download replaces the old one. See the
-[changelog](CHANGELOG.md) for what is new in each version.
+rFactor 2 is left out of the downloads until it is tested.
+
+They have the same names in every version, so a new download replaces the old one. See the [changelog](CHANGELOG.md)
+for what is new in each version.
 
 ## Installing
 
@@ -34,13 +63,23 @@ Unpack the 7z and copy its `techspeed_farroupilha` folder into `assettocorsa/con
 old folder first rather than unpacking over it.
 
 Custom Shaders Patch is recommended. It adds the grass, rain effects and night lights. The track still loads without it,
-but those features are missing.
+but those features are missing. Replays have TV cameras on both layouts: from the judges' cabin, the small tower and the
+pit garages, and round the lap.
 
 Servers need this same version of the track.
 
 ### BeamNG.drive
 
-Drop the zip in BeamNG's `mods` folder as it is, without unzipping it.
+Drop the zip in BeamNG's `mods` folder as it is, without unzipping it. Both layouts have their start, a time trial and
+an AI race.
+
+## Known limits
+
+- The AI lines are generated from the track geometry, not recorded from a driven lap, so AI pace may need tuning.
+- The hills and land out to the horizon are not there yet.
+- rFactor 2: not in the downloads until it is tested.
+
+What is still to be done is in the [TODO](TODO.md).
 
 ## Track map
 

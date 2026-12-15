@@ -13,9 +13,10 @@ const ROOT = resolve(__dirname, "../..");
 const AC = `${ROOT}/build/ac/content/tracks/techspeed_farroupilha`;
 const OUT = `${ROOT}/docs/renders`;
 const SIZE: [number, number] = [1920, 1080];
-/** metres: the grid's camera behind the start, to the side and up; the paddock's ahead of the start, to the side and up */
-const SIDE = { back: 75, across: -16, up: 9 };
-const BACK = { ahead: 30, across: -22, up: 11 };
+/** metres: the grid's camera behind the start, to the side and up; the paddock's ahead of the start, to the side and up (on the infield's side, the
+ * right: the pit terrace stands close beside the start straight, on its left) */
+const SIDE = { back: 75, across: 14, up: 9 };
+const BACK = { ahead: 30, across: 8, up: 12 };
 const files = {
 	read: async (p: string) => new Uint8Array(readFileSync(p)),
 	list: async (d: string) => readdirSync(d),
