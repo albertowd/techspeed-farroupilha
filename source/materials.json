@@ -2,8 +2,8 @@
  "version": 1,
  "materials": {
   "Tarmac Dark": {
-   "colour": "scan_tarmac_dark.png",
-   "normal": "scan_tarmac_dark_nm.png",
+   "colour": "asphalt_wide.png",
+   "normal": "asphalt_wide_nm.png",
    "alpha": "opaque",
    "targets": {
     "ac": {
@@ -73,22 +73,22 @@
       [
        "txDiffuse",
        0,
-       "scan_tarmac_dark.dds"
+       "asphalt_wide.dds"
       ],
       [
        "txNormal",
        1,
-       "scan_tarmac_dark_nm.dds"
+       "asphalt_wide_nm.dds"
       ],
       [
        "txMaps",
        2,
-       "scan_tarmac_dark_maps.dds"
+       "asphalt_wide_maps.dds"
       ],
       [
        "txDetail",
        3,
-       "scan_tarmac_dark.dds"
+       "asphalt_wide.dds"
       ]
      ],
      "night": {
@@ -103,9 +103,9 @@
      }
     }
    },
-   "metres": 5,
+   "metres": 20,
    "surface": "asphalt",
-   "roughness": "scan_tarmac_dark_rough.png",
+   "roughness": "asphalt_wide_rough.png",
    "covers_grass": true
   },
   "Tarmac Light": {
@@ -1296,19 +1296,19 @@
    "ac": "DXT1",
    "normal": false
   },
-  "scan_tarmac_dark.png": {
+  "asphalt_wide.png": {
    "ac": "DXT1",
    "normal": false
   },
-  "scan_tarmac_dark_maps.png": {
+  "asphalt_wide_maps.png": {
    "ac": "DXT1",
    "normal": false
   },
-  "scan_tarmac_dark_nm.png": {
+  "asphalt_wide_nm.png": {
    "ac": "DXT5",
    "normal": true
   },
-  "scan_tarmac_dark_rough.png": {
+  "asphalt_wide_rough.png": {
    "ac": "DXT1",
    "normal": false
   },

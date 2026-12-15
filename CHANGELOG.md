@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0
 
 - Two layouts: Long, 892 m round the whole track, and Short, 481 m round the outer loop.
 - Both layouts start from the same grid: 34 karts in two columns down the start straight, the pole on the west side.
@@ -18,6 +18,7 @@
 - The paddock's ambulance, its flags and its parasols.
 - The club's wall along Rua São Vicente, with its one gate by the crosswalk, and the paddock paved where the picture shows asphalt.
 - The ground's real rises and falls, measured from a drone's video: the track slopes gently down to the back straight, with a bank over the start straight.
+- The corners lean inward as the real ones do, measured from the drone's video, the last one before the start more than the straight after it.
 - The city round the track: its streets lit at night, the houses east of Rua São Vicente, the flats, the school and the works.
 - The soccer pitch below the track, with its goals and its small stand, and the stadium on the hill above it.
 - The woods round the track, planted where the satellite picture has them, and the bushes close behind the tyres.
