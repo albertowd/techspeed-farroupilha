@@ -1,5 +1,5 @@
 Title: Techspeed Farroupilha
-Version: 0.1.0
+Version: 0.2.0
 Tag line: The kart track of the Farroupilha Kart Clube in Farroupilha, Brazil, with two layouts and a 34-kart grid.
 
 ----- paste everything below into the description -----
@@ -33,7 +33,7 @@ Both start from the same grid: 34 karts in two columns down the east straight.
 
 [LIST]
 [*]34 grid slots and 34 pit boxes in the pit building's garages on both layouts.
-[*]The club as it stands: the white pit building stepping down the slope, the office, the halls, the small tower and the judges' cabin on the bank.
+[*]The club as it stands: the pit building stepping down the slope with its numbered garages, the footbridge to the bank, the podium, the office, the halls, the small tower and the judges' cabin.
 [*]The ground's real rises and falls and the corners' real lean, measured from a drone's video.
 [*]Tyre walls where they really stand, and rubber laid on the racing lines.
 [*]AI lines and pit lanes on both layouts, and the track map in Assetto Corsa.
@@ -45,7 +45,9 @@ Both start from the same grid: 34 karts in two columns down the east straight.
 
 [SCREENSHOT: ../docs/renders/3-paddock.jpg]
 
-[SCREENSHOT: ../docs/screens/ac/1-start-night.jpg]
+[SCREENSHOT: ../docs/screens/ac/1-start.jpg]
+
+[SCREENSHOT: ../docs/screens/ac/4-night.jpg]
 
 [HEADING=2]Requirements[/HEADING]
 

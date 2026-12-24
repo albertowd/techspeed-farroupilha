@@ -10,6 +10,9 @@ track/models/
 tools/reference/video/*
 !tools/reference/video/README.md
 
+# the photos the pictures are made from: they carry the place they were taken at; kept locally only
+tools/reference/photos/
+
 # Python: the tools' packages (tools/requirements.txt) in a local .venv
 __pycache__/
 *.pyc

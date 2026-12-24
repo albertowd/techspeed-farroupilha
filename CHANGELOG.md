@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0
+
+- The track's name along the pit building's front to the car park, Kartódromo Municipal de Farroupilha, with the kart club's badge.
+- The pit garages as the real ones: square red posts with each garage's number, brick counters under concrete slabs between them, two round lamps each.
+- The pit building's roof edge and the wall along the pits painted grey, and the light poles of grey concrete, as they are today.
+- The tyres in front of the pit wall in red and white groups, standing out on the grass.
+- The blue footbridge from the pit roof to the bank, the blue podium by the office and the low white building by the street.
+- Trees in the car park and a hedge along the fence by the soccer pitch.
+- The grass pavers behind the kerbs from a photo of real ones: worn concrete blocks with earth and grass in their holes.
+- The grass behind the kerbs level with their outer edge: a kart that runs wide rolls onto it and back, no longer caught on a step.
+
 ## 0.1.0
 
 - Two layouts: Long, 892 m round the whole track, and Short, 481 m round the outer loop.

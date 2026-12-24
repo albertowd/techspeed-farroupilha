@@ -28,6 +28,7 @@ kerbs.
 | `tools/reference/surroundings/osm_*.json` | OpenStreetMap's buildings over the same area; `osm_roads_*.json`, its streets and paths, which the track's `1ROAD_STREET_` and `1ROAD_PATH_` roads follow. |
 | `tools/reference/terrain/` | The terrain made from them: the heights filtered of trees and roofs, and its layers. Its edits (`terrain.json`) lay over them `measured.npz`, the club's ground measured from the drone's video (metres to add, 1 m apart), then level the paddock, the street on the hill, the judges' ledge, the pit entry and the pit exit. |
 | `tools/reference/video/` | Onboard laps for reference, kept locally only (see its README). |
+| `tools/reference/photos/` | The photo the grass pavers' picture is made from, kept locally only: it carries the place it was taken at. |
 | `source/textures/satellite.jpg` | The editor's map: the middle 1 km of the picture. |
 | `source/materials.json`, `source/textures/` | The track's own materials and their pictures, over the editor's library: the asphalt, the pavers, the concrete, the kerbs and the painted lines (Techspeed Tarumã's, the asphalt made greyer and cracked and the kerbs' paint cleaner after the videos), the barrier tyres gone grey, and the ground's and the far land's, which the build paints. |
 | `source/textures/ground_covers.png` | The map retouched by hand, the club's lawn and its bare earth painted clear of shadows: where the build reads what is grass and what is earth (the track file's `ground.covers`). Only the generated ground uses it; the editor shows the map. |
@@ -100,6 +101,9 @@ py -3.13 -m venv .venv
 | `python tools/far_land.py heights\|google\|esri ...` | Fetches the far land's heights (Google Elevation) or a photo of it (Google's satellite, Esri World Imagery) over a square round the origin, as the editor's terrain reads them; Google's need a Google Maps API key in `GOOGLE_API_KEY`. Its docstring has the commands that fetched Tarumã's, as an example. |
 | `python tools/plant_woods.py [--dry] [--picture out.jpg]` | Plants the woods where the satellite picture has them, out to 350 m from the track's roads, off the roads, the streets, the objects and the buildings, into `track.json`'s `trees`; the trees already there stay, so running it again only fills gaps. `--dry` plants nothing, `--picture` draws them over the picture to check. |
 | `python tools/techspeed_brand.py` | Writes the Techspeed logos in `source/track/ui` (`icon.png`, `logo.png`); `banner <name> ...` draws a banner's lettering. |
+| `python tools/pit_name.py` | Draws the name along the pit building's front (Kartódromo Municipal de Farroupilha, its bars and the club's badge, as the 2018 and 2022 videos have them) into `source/textures/models/ClubFasciaName.png`: the track's own picture of the plain sheet on the editor's `pit_stalls_middle`. |
+| `python tools/pole_picture.py` | Draws the light poles' grey concrete (as the 2025 and 2026 videos have them) into `source/textures/models/ClubPole.png`: the track's own picture of the pole on the editor's light poles, which are brown wood there. |
+| `python tools/paver_picture.py ../top-race-editor/models/library/textures [../techspeed-velopark]` | Makes the grass pavers behind the kerbs, `source/textures/KerbPavers.png` and its bumps `KerbPavers_nm.png`, from a photo of real ones (`tools/reference/photos`): its lattice straightened, its light evened, its blocks laid side by side so the picture goes round. The track's own over the editor's drawn ones; written to each other track named too, as Techspeed Velopark has the same. |
 | `python tools/social_preview.py <picture> [--x 0.5]` | Makes `docs/social_preview.jpg`, the repository's picture on GitHub (1280 by 640), from a render or a screenshot of the track (`docs/renders/1-overview.jpg` for now): cut to it, with the Techspeed badge and the club's name across its foot. |
 | `node tools/readme_renders/render.mjs` | Renders `docs/renders` again with the editor's own renderer, in its Electron, with the editor beside this repository (`../top-race-editor`, its packages installed): the whole circuit, the grid and the paddock, from the first layout of `track.json` (or the one `MAIN_LAYOUT` names). |
 
@@ -173,10 +177,9 @@ Every release follows the rules in steps 1, 3 and 4; don't tag until they all ho
    `source/track/ui`; the layouts' previews and outlines come from the editor's build. `docs/social_preview.jpg` (the
    repository's picture on GitHub) comes from the overview render: `python tools/social_preview.py
    docs/renders/1-overview.jpg` makes it again. Upload the new social preview to GitHub (Settings, Social preview) and
-   the new renders to overtake.gg. The screenshots in `docs/screens` are frames of Techspeed Kart's video recordings
-   (its `tools/video_record.py`, with its `video/farroupilha.toml`), their HDR tone mapped to SDR (ffmpeg's
-   `zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv`):
-   take them again when their part of the track changed.
+   the new renders to overtake.gg. The screenshots in `docs/screens` are taken in the games with the
+   new version installed, the same views in both, with HDR off in both (a screenshot of an HDR picture comes out burnt
+   or pale); Assetto Corsa's night ones are brightened a little afterwards.
 4. **Revise every document.** Read `README.md`, `CONTRIBUTING.md`, `TODO.md`, the track's own
    `source/track/README.md` and `overtake/OVERTAKE.md` (its `Version:` line too; written for the first release, as
    Techspeed Tarumã's) through against the release and fix what is stale: layouts, features, figures, file names,

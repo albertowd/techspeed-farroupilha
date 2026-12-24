@@ -7,7 +7,6 @@ is done.
 
 - The hills and land round the track out to the horizon.
 - The grid's numbers painted on the east straight.
-- The club's name and badge along the pit terrace's edge, and the stair from its roof up the hill.
 - The flags, signs and banners round the paddock.
 - Techspeed's banners with FARROUPILHA on them, as at Tarumã.
 - AI lines recorded from a driven lap, not generated from the track's shape.

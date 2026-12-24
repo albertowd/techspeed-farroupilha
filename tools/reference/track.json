@@ -54,7 +54,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "left",
@@ -64,7 +65,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -74,7 +76,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -103,7 +106,8 @@
       "from": 0,
       "to": 10.5,
       "outer": "to"
-     }
+     },
+     "back_ramp": 0
     }
    ],
    "curve": [
@@ -354,7 +358,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "left",
@@ -364,7 +369,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "left",
@@ -375,7 +381,7 @@
      "inset": 0,
      "start": "triangle",
      "end": "triangle",
-     "back": 1.15,
+     "back": 1.6,
      "ribs": 1.1
     },
     {
@@ -417,7 +423,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "left",
@@ -727,7 +734,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "left",
@@ -748,7 +756,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -758,7 +767,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -768,7 +778,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -778,7 +789,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -788,7 +800,8 @@
      "width": 1,
      "inset": 0,
      "start": "triangle",
-     "end": "triangle"
+     "end": "triangle",
+     "back_ramp": 0
     },
     {
      "side": "right",
@@ -13406,8 +13419,8 @@
     "collision": "wall"
    },
    {
-    "name": "TYRES_4",
-    "model": "tyre_stack",
+    "name": "TYRES_4_1",
+    "model": "tyre_stack_red",
     "curve": [
      {
       "p": [
@@ -13419,46 +13432,875 @@
        0.0
       ],
       "out": [
-       0.046,
-       -2.773
+       -0.003,
+       -0.636
       ]
      },
      {
       "p": [
-       -127.861,
-       65.89
+       -127.363,
+       84.262
       ],
       "in": [
-       0.105,
-       1.558
+       0.003,
+       0.636
       ],
       "out": [
-       -0.698,
-       -10.311
+       -0.01,
+       -0.636
       ]
      },
      {
       "p": [
-       -129.248,
-       34.912
+       -127.394,
+       82.355
       ],
       "in": [
-       0.552,
-       10.07
+       0.01,
+       0.636
       ],
       "out": [
-       -0.531,
-       -9.697
+       -0.013,
+       -0.636
       ]
      },
+     {
+      "p": [
+       -127.433,
+       80.448
+      ],
+      "in": [
+       0.013,
+       0.636
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_2",
+    "model": "tyre_stack_white",
+    "curve": [
+     {
+      "p": [
+       -127.448,
+       79.799
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.015,
+       -0.636
+      ]
+     },
+     {
+      "p": [
+       -127.493,
+       77.892
+      ],
+      "in": [
+       0.015,
+       0.636
+      ],
+      "out": [
+       -0.016,
+       -0.636
+      ]
+     },
+     {
+      "p": [
+       -127.541,
+       75.985
+      ],
+      "in": [
+       0.016,
+       0.636
+      ],
+      "out": [
+       -0.017,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -127.592,
+       74.079
+      ],
+      "in": [
+       0.017,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_3",
+    "model": "tyre_stack_red",
+    "curve": [
+     {
+      "p": [
+       -127.61,
+       73.429
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.018,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -127.664,
+       71.523
+      ],
+      "in": [
+       0.018,
+       0.635
+      ],
+      "out": [
+       -0.019,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -127.722,
+       69.617
+      ],
+      "in": [
+       0.019,
+       0.635
+      ],
+      "out": [
+       -0.021,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -127.785,
+       67.711
+      ],
+      "in": [
+       0.021,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_4",
+    "model": "tyre_stack_white",
+    "curve": [
+     {
+      "p": [
+       -127.809,
+       67.061
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.034,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -127.91,
+       65.157
+      ],
+      "in": [
+       0.034,
+       0.635
+      ],
+      "out": [
+       -0.039,
+       -0.634
+      ]
+     },
+     {
+      "p": [
+       -128.027,
+       63.253
+      ],
+      "in": [
+       0.039,
+       0.634
+      ],
+      "out": [
+       -0.036,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.134,
+       61.349
+      ],
+      "in": [
+       0.036,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_5",
+    "model": "tyre_stack_red",
+    "curve": [
+     {
+      "p": [
+       -128.168,
+       60.7
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.031,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.263,
+       58.795
+      ],
+      "in": [
+       0.031,
+       0.635
+      ],
+      "out": [
+       -0.029,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.349,
+       56.89
+      ],
+      "in": [
+       0.029,
+       0.635
+      ],
+      "out": [
+       -0.027,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.43,
+       54.985
+      ],
+      "in": [
+       0.027,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_6",
+    "model": "tyre_stack_white",
+    "curve": [
+     {
+      "p": [
+       -128.456,
+       54.335
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.025,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.53,
+       52.429
+      ],
+      "in": [
+       0.025,
+       0.635
+      ],
+      "out": [
+       -0.024,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.601,
+       50.524
+      ],
+      "in": [
+       0.024,
+       0.635
+      ],
+      "out": [
+       -0.023,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.671,
+       48.618
+      ],
+      "in": [
+       0.023,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_7",
+    "model": "tyre_stack_red",
+    "curve": [
+     {
+      "p": [
+       -128.694,
+       47.968
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.023,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.764,
+       46.062
+      ],
+      "in": [
+       0.023,
+       0.635
+      ],
+      "out": [
+       -0.024,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.835,
+       44.157
+      ],
+      "in": [
+       0.024,
+       0.635
+      ],
+      "out": [
+       -0.025,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -128.909,
+       42.251
+      ],
+      "in": [
+       0.025,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_8",
+    "model": "tyre_stack_white",
+    "curve": [
+     {
+      "p": [
+       -128.935,
+       41.601
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.027,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.015,
+       39.696
+      ],
+      "in": [
+       0.027,
+       0.635
+      ],
+      "out": [
+       -0.029,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.101,
+       37.791
+      ],
+      "in": [
+       0.029,
+       0.635
+      ],
+      "out": [
+       -0.032,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.196,
+       35.886
+      ],
+      "in": [
+       0.032,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_9",
+    "model": "tyre_stack_red",
+    "curve": [
+     {
+      "p": [
+       -129.231,
+       35.237
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.034,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.333,
+       33.333
+      ],
+      "in": [
+       0.034,
+       0.635
+      ],
+      "out": [
+       -0.033,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.431,
+       31.428
+      ],
+      "in": [
+       0.033,
+       0.635
+      ],
+      "out": [
+       -0.032,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.526,
+       29.523
+      ],
+      "in": [
+       0.032,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_10",
+    "model": "tyre_stack_white",
+    "curve": [
+     {
+      "p": [
+       -129.558,
+       28.874
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.03,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.649,
+       26.969
+      ],
+      "in": [
+       0.03,
+       0.635
+      ],
+      "out": [
+       -0.029,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.737,
+       25.064
+      ],
+      "in": [
+       0.029,
+       0.635
+      ],
+      "out": [
+       -0.029,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.823,
+       23.159
+      ],
+      "in": [
+       0.029,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_11",
+    "model": "tyre_stack_red",
+    "curve": [
+     {
+      "p": [
+       -129.852,
+       22.51
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.028,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -129.935,
+       20.604
+      ],
+      "in": [
+       0.028,
+       0.635
+      ],
+      "out": [
+       -0.027,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.016,
+       18.699
+      ],
+      "in": [
+       0.027,
+       0.635
+      ],
+      "out": [
+       -0.027,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.096,
+       16.793
+      ],
+      "in": [
+       0.027,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_12",
+    "model": "tyre_stack_white",
+    "curve": [
+     {
+      "p": [
+       -130.123,
+       16.144
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.026,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.201,
+       14.238
+      ],
+      "in": [
+       0.026,
+       0.635
+      ],
+      "out": [
+       -0.025,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.277,
+       12.333
+      ],
+      "in": [
+       0.025,
+       0.635
+      ],
+      "out": [
+       -0.025,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.353,
+       10.427
+      ],
+      "in": [
+       0.025,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4_13",
+    "model": "tyre_stack_red",
+    "curve": [
+     {
+      "p": [
+       -130.378,
+       9.778
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       -0.025,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.452,
+       7.872
+      ],
+      "in": [
+       0.025,
+       0.635
+      ],
+      "out": [
+       -0.024,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.525,
+       5.966
+      ],
+      "in": [
+       0.024,
+       0.635
+      ],
+      "out": [
+       -0.024,
+       -0.635
+      ]
+     },
+     {
+      "p": [
+       -130.597,
+       4.061
+      ],
+      "in": [
+       0.024,
+       0.635
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "closed": false,
+    "spacing": 0.65,
+    "rows": 1,
+    "fit": "place",
+    "collision": "wall"
+   },
+   {
+    "name": "TYRES_4",
+    "model": "tyre_stack",
+    "curve": [
      {
       "p": [
        -130.622,
        3.411
       ],
       "in": [
-       0.36,
-       9.559
+       0.0,
+       0.0
       ],
       "out": [
        -0.041,
@@ -13890,7 +14732,7 @@
    },
    {
     "name": "PIT_TERRACE_1",
-    "model": "pit_terrace_south",
+    "model": "pit_stalls_south",
     "curve": [
      {
       "p": [
@@ -13912,7 +14754,7 @@
    },
    {
     "name": "PIT_TERRACE_2",
-    "model": "pit_terrace_middle",
+    "model": "pit_stalls_middle",
     "curve": [
      {
       "p": [
@@ -13934,7 +14776,7 @@
    },
    {
     "name": "PIT_TERRACE_3",
-    "model": "pit_terrace_north",
+    "model": "pit_stalls_north",
     "curve": [
      {
       "p": [
@@ -14005,7 +14847,7 @@
    },
    {
     "name": "HALL_1",
-    "model": "hall_small",
+    "model": "club_store",
     "curve": [
      {
       "p": [
@@ -14023,12 +14865,7 @@
      }
     ],
     "heading": 1.5708,
-    "scale": [
-     1.49,
-     1.0,
-     0.99
-    ],
-    "collision": "model"
+    "collision": "static"
    },
    {
     "name": "OFFICE_1",
@@ -14109,6 +14946,50 @@
      1.0,
      0.72
     ],
+    "collision": "static"
+   },
+   {
+    "name": "FOOTBRIDGE_1",
+    "model": "club_footbridge",
+    "curve": [
+     {
+      "p": [
+       -141.0,
+       -18.65
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "heading": 1.5708,
+    "collision": "static"
+   },
+   {
+    "name": "PODIUM_1",
+    "model": "club_podium",
+    "curve": [
+     {
+      "p": [
+       -149.5,
+       -3.88
+      ],
+      "in": [
+       0.0,
+       0.0
+      ],
+      "out": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "heading": 0.047,
     "collision": "static"
    },
    {
@@ -15284,7 +16165,7 @@
    },
    {
     "name": "FENCE_1",
-    "model": "wall_low_white",
+    "model": "pit_wall_grey",
     "curve": [
      {
       "p": [
@@ -59700,6 +60581,237 @@
    "z": -35.76,
    "heading": -0.058,
    "scale": 1.162
+  },
+  {
+   "model": "broad_n4",
+   "x": -157.6,
+   "z": 80.5,
+   "heading": -1.106,
+   "scale": 0.95
+  },
+  {
+   "model": "broad_n1",
+   "x": -157.6,
+   "z": 74.0,
+   "heading": -2.193,
+   "scale": 0.85
+  },
+  {
+   "model": "broad_n5",
+   "x": -157.6,
+   "z": 67.0,
+   "heading": 0.948,
+   "scale": 0.9
+  },
+  {
+   "model": "broad_n4",
+   "x": -157.6,
+   "z": 38.5,
+   "heading": -2.685,
+   "scale": 0.9
+  },
+  {
+   "model": "broad_n1",
+   "x": -157.6,
+   "z": 31.5,
+   "heading": 0.225,
+   "scale": 0.8
+  },
+  {
+   "model": "understory_2",
+   "x": -114.85,
+   "z": 95.51,
+   "heading": -0.661,
+   "scale": 0.462
+  },
+  {
+   "model": "understory_0",
+   "x": -111.83,
+   "z": 95.62,
+   "heading": -0.843,
+   "scale": 0.464
+  },
+  {
+   "model": "understory_0",
+   "x": -108.84,
+   "z": 95.25,
+   "heading": -2.6,
+   "scale": 0.555
+  },
+  {
+   "model": "understory_5",
+   "x": -105.85,
+   "z": 94.91,
+   "heading": -0.474,
+   "scale": 0.657
+  },
+  {
+   "model": "understory_2",
+   "x": -102.86,
+   "z": 94.65,
+   "heading": 0.82,
+   "scale": 0.596
+  },
+  {
+   "model": "understory_5",
+   "x": -99.86,
+   "z": 94.43,
+   "heading": -0.649,
+   "scale": 0.694
+  },
+  {
+   "model": "understory_7",
+   "x": -96.48,
+   "z": 93.73,
+   "heading": -2.304,
+   "scale": 0.555
+  },
+  {
+   "model": "understory_5",
+   "x": -93.38,
+   "z": 93.37,
+   "heading": -1.203,
+   "scale": 0.654
+  },
+  {
+   "model": "understory_5",
+   "x": -90.4,
+   "z": 92.5,
+   "heading": 0.447,
+   "scale": 0.497
+  },
+  {
+   "model": "understory_6",
+   "x": -87.37,
+   "z": 91.81,
+   "heading": -2.746,
+   "scale": 0.465
+  },
+  {
+   "model": "understory_6",
+   "x": -84.45,
+   "z": 91.27,
+   "heading": 0.199,
+   "scale": 0.644
+  },
+  {
+   "model": "understory_4",
+   "x": -81.3,
+   "z": 90.83,
+   "heading": -0.869,
+   "scale": 0.512
+  },
+  {
+   "model": "understory_7",
+   "x": -78.22,
+   "z": 90.07,
+   "heading": -1.607,
+   "scale": 0.594
+  },
+  {
+   "model": "understory_3",
+   "x": -75.06,
+   "z": 89.67,
+   "heading": 1.441,
+   "scale": 0.522
+  },
+  {
+   "model": "understory_0",
+   "x": -72.07,
+   "z": 89.48,
+   "heading": 0.075,
+   "scale": 0.491
+  },
+  {
+   "model": "understory_4",
+   "x": -68.79,
+   "z": 88.59,
+   "heading": -0.492,
+   "scale": 0.691
+  },
+  {
+   "model": "understory_5",
+   "x": -65.48,
+   "z": 87.93,
+   "heading": 0.459,
+   "scale": 0.669
+  },
+  {
+   "model": "understory_6",
+   "x": -62.13,
+   "z": 87.56,
+   "heading": -0.941,
+   "scale": 0.574
+  },
+  {
+   "model": "understory_0",
+   "x": -58.75,
+   "z": 87.34,
+   "heading": 2.135,
+   "scale": 0.686
+  },
+  {
+   "model": "understory_6",
+   "x": -55.44,
+   "z": 86.64,
+   "heading": -2.732,
+   "scale": 0.633
+  },
+  {
+   "model": "understory_5",
+   "x": -52.13,
+   "z": 86.04,
+   "heading": 3.097,
+   "scale": 0.655
+  },
+  {
+   "model": "understory_4",
+   "x": -48.97,
+   "z": 85.54,
+   "heading": 2.431,
+   "scale": 0.537
+  },
+  {
+   "model": "understory_3",
+   "x": -45.91,
+   "z": 85.48,
+   "heading": -2.085,
+   "scale": 0.479
+  },
+  {
+   "model": "understory_7",
+   "x": -42.99,
+   "z": 84.51,
+   "heading": -1.335,
+   "scale": 0.635
+  },
+  {
+   "model": "understory_7",
+   "x": -39.96,
+   "z": 84.26,
+   "heading": -0.022,
+   "scale": 0.492
+  },
+  {
+   "model": "understory_3",
+   "x": -36.96,
+   "z": 83.81,
+   "heading": 2.408,
+   "scale": 0.655
+  },
+  {
+   "model": "understory_3",
+   "x": -33.92,
+   "z": 83.64,
+   "heading": 1.296,
+   "scale": 0.697
+  },
+  {
+   "model": "understory_4",
+   "x": -30.93,
+   "z": 83.08,
+   "heading": 2.875,
+   "scale": 0.488
   }
  ],
  "layouts": {

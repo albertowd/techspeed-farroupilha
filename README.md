@@ -26,12 +26,14 @@ The track as the Top Race Editor renders it from the Assetto Corsa build, the sa
 
 ### Screenshots
 
-In the games, from 0.1.0 (frames of the video above):
+In the games, from 0.2.0, with Techspeed's rental karts:
 
 | Assetto Corsa | BeamNG.drive |
 |---|---|
-| ![The start at night in Assetto Corsa](docs/screens/ac/1-start-night.jpg) | ![The start at night in BeamNG.drive](docs/screens/beamng/2-start-night.jpg) |
-| ![The track from above in Assetto Corsa](docs/screens/ac/2-overview.jpg) | ![The track from above in BeamNG.drive](docs/screens/beamng/1-overview.jpg) |
+| ![The start and the pit terrace in Assetto Corsa](docs/screens/ac/1-start.jpg) | ![The start and the pit terrace in BeamNG.drive](docs/screens/beamng/1-start.jpg) |
+| ![The track from above in Assetto Corsa](docs/screens/ac/2-overview.jpg) | ![The track from above in BeamNG.drive](docs/screens/beamng/2-overview.jpg) |
+| ![A kart into the inner loop in Assetto Corsa](docs/screens/ac/3-corner.jpg) | ![A kart into the inner loop in BeamNG.drive](docs/screens/beamng/3-corner.jpg) |
+| ![The start at night in Assetto Corsa](docs/screens/ac/4-night.jpg) | ![The start at night in BeamNG.drive](docs/screens/beamng/4-night.jpg) |
 
 ## Layouts
 

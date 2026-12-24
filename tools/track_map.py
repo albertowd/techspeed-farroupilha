@@ -22,7 +22,8 @@ GRASS, ROAD, PAVING = (196, 214, 170), (150, 150, 150), (206, 200, 186)
 # the kerbs' materials, as the editor names them, by the start of their name
 KERBS = {'KerbConcrete': ((40, 90, 200), 'concrete kerb'), 'KerbRamp': ((214, 50, 50), 'ramp kerb'),
          'KerbFloor': ((230, 140, 20), 'floor kerb'), 'KerbRound': ((235, 195, 0), 'round kerb'),
-         'Rumble': ((200, 60, 200), 'other kerb')}
+         'KerbPavers': ((110, 125, 60), 'grass pavers'),
+         'KerbRibs': ((150, 135, 110), 'ribbed concrete'), 'Rumble': ((200, 60, 200), 'other kerb')}
 
 
 def font(size, bold=False):
