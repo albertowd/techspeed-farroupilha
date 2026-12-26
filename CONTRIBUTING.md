@@ -37,6 +37,7 @@ kerbs.
 | `docs/` | The README's renders in `renders` and its screenshots from the games in `screens` (used on the overtake.gg page too), the repository's picture on GitHub in `social_preview.jpg`, and the track and objects maps. |
 | `overtake/OVERTAKE.md` | The overtake.gg description, to paste into its page. |
 | `tools/` | The tools beside the editor: the maps, the far land, the logos, the README's renders and the social preview. See [The tools](#the-tools). |
+| `video/` | The race video's settings (`race.toml`) and the camera app the recorder puts in Assetto Corsa. See [The race video](#the-race-video). |
 | `.github/workflows/` | The Release action: lints the tools, then builds Assetto Corsa and BeamNG.drive with a release of the editor. |
 | `pyproject.toml`, `.pre-commit-config.yaml` | The tools' lint, Ruff, and the hook that runs it before every commit. See [Linting and SonarQube](#linting-and-sonarqube). |
 | `docker-compose.yml`, `sonar-project.properties` | A SonarQube server on this machine, to scan the tools' code. |
@@ -105,6 +106,7 @@ py -3.13 -m venv .venv
 | `python tools/pole_picture.py` | Draws the light poles' grey concrete (as the 2025 and 2026 videos have them) into `source/textures/models/ClubPole.png`: the track's own picture of the pole on the editor's light poles, which are brown wood there. |
 | `python tools/paver_picture.py ../top-race-editor/models/library/textures [../techspeed-velopark]` | Makes the grass pavers behind the kerbs, `source/textures/KerbPavers.png` and its bumps `KerbPavers_nm.png`, from a photo of real ones (`tools/reference/photos`): its lattice straightened, its light evened, its blocks laid side by side so the picture goes round. The track's own over the editor's drawn ones; written to each other track named too, as Techspeed Velopark has the same. Also `GrassPavers.png` and `GrassPavers_nm.png`, the pavers without their concrete edge, for the paved patch inside the hairpin. |
 | `python tools/social_preview.py <picture> [--x 0.5]` | Makes `docs/social_preview.jpg`, the repository's picture on GitHub (1280 by 640), from a render or a screenshot of the track (`docs/renders/1-overview.jpg` for now): cut to it, with the Techspeed badge and the club's name across its foot. |
+| `python tools/race_video.py` | Films the track's race video in Assetto Corsa and cuts it together: see [The race video](#the-race-video). |
 | `node tools/readme_renders/render.mjs` | Renders `docs/renders` again with the editor's own renderer, in its Electron, with the editor beside this repository (`../top-race-editor`, its packages installed): the whole circuit, the grid and the paddock, from the first layout of `track.json` (or the one `MAIN_LAYOUT` names). |
 
 `tools/kn5io.py` reads the build's kn5 models for the maps. The tools are Techspeed Tarumã's (and, before it, Techspeed
@@ -117,6 +119,28 @@ club's own, `npm run model:club`), their materials, pictures and light series in
 (`models/library`), which lies under this track's `source/materials.json`, `source/textures` and `source/lights.json`:
 what the track has of its own wins. A picture in `source/textures/models` takes the place of an editor's model's own
 picture of the same name, in every game (Techspeed Tarumã's banner and backdrop are such pictures).
+
+## The race video
+
+A video of about two minutes for the track's page: a grid of 10 karts racing from the afternoon into the night, filmed in
+Assetto Corsa in 4K HDR at 60 frames per second, with the track's name and version over the start.
+`python tools/race_video.py` makes all of it, in four steps that also run on their own (`plan`, `record`, `compose`, `check`):
+
+- `video/race.toml` is what is the track's own: the kart and how many race, the words over the film, the hours, and where
+  the cameras stand along the lap. `plan` draws them on the lap, `build/video/race/plan.png`.
+- `record` films every shot in one race, with OBS (about 8 minutes: leave the computer alone), then draws a sheet of
+  them, `build/video/race/takes/<take>.jpg`. `--only late,night` films just those again. It names any shot
+  that was too much for the graphics card (a low sun over many trees): film that one again a step lower,
+  `record --only dusk --dlss 0.5`.
+- Look at the sheet. `build/video/race/edit.toml` says which take of each shot is used, and which part of it: change it
+  where a kart comes late or a post is in the way, then run `compose` again.
+- `check` prints the film's length, loudness and any repeated frames, and draws a sheet of it, `film.jpg`.
+
+It needs the Techspeed Kart repository beside this one (`../techspeed-kart`, or `KART_REPO`: its tools drive OBS and the
+game), the track and the kart installed in Assetto Corsa with Custom Shaders Patch, and OBS open with its WebSocket server
+on and a scene showing the whole 4K HDR screen. The game's and OBS's settings are put back after. The version in the
+film is the changelog's newest: film it after building and installing the release. The script is the same in every
+Techspeed track and Guaporé Kartodrome: a change to it goes into all four.
 
 ## Linting and SonarQube
 
