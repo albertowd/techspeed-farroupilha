@@ -1,5 +1,5 @@
 Title: Techspeed Farroupilha
-Version: 0.2.0
+Version: 0.2.1
 Tag line: The kart track of the Farroupilha Kart Clube in Farroupilha, Brazil, with two layouts and a 34-kart grid.
 
 ----- paste everything below into the description -----

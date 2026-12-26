@@ -1,6 +1,6 @@
 # Techspeed Farroupilha
 
-Version 0.2.0, by Alberto Wollmann Dietrich.
+Version 0.2.1, by Alberto Wollmann Dietrich.
 
 The kart track of the Farroupilha Kart Clube in Farroupilha, Brazil, for Assetto Corsa and BeamNG.drive.
 

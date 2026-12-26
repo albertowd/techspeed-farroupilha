@@ -78,7 +78,7 @@ def main(out):
         if m['visible'] and n.startswith(('1ROAD', '1KERB')) and not n.startswith('1ROAD_KERB'):
             t = in_area(flat_triangles(m))
             if len(t):
-                floors.append(('paving' if 'concrete' in mat.lower() or 'light' in mat.lower() else 'road', t))
+                floors.append(('paving' if any(w in mat.lower() for w in ('concrete', 'light', 'pavers')) else 'road', t))
 
     # north up, as the track lies on the ground (tools/compass.py); a band of TOP pixels over it for the title
     frame = NorthUp.area(*AREA, SCALE, offset=(0, TOP), extra=(0, TOP))

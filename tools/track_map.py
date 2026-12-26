@@ -49,6 +49,8 @@ def shape(tri):
 
 
 def kerb_kind(mat):
+    if mat == 'Grass Pavers':       # (the paved patch inside the hairpin)
+        return 'KerbPavers'
     return next((k for k in KERBS if mat.startswith(k)), None)
 
 

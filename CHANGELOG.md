@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.1
+
+- The tyre wall between the two back straights stands in full view of both again, no longer sunk behind the kerb.
+- That kerb as the real one: ribbed concrete, then grass almost level up to the tyres, no steep pavers.
+- The grass inside the last curve low and flat, dropping right behind the tyre wall, so the curve and the start straight are in sight.
+- The hairpin's inside kerb the same width all round the bend, with the grass pavers filling the inside of it as at the real one.
+- Every tyre wall on even ground: no more stacks popping up or sinking where the grass was bumpy.
+- The ground outside the hairpin, behind its kerb, paved in concrete.
+
 ## 0.2.0
 
 - The track's name along the pit building's front to the car park, Kartódromo Municipal de Farroupilha, with the kart club's badge.

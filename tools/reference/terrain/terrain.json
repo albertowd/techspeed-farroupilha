@@ -494,6 +494,16 @@
    ],
    "sigma_m": 2.0,
    "ease_m": 2.0
+  },
+  {
+   "type": "raster",
+   "name": "grass between the north straights",
+   "file": "bank_north_straights.npz"
+  },
+  {
+   "type": "raster",
+   "name": "ground under the tyre walls",
+   "file": "tyre_walls.npz"
   }
  ]
 }

@@ -7,6 +7,9 @@ The folder is the editor's library's pictures. Written to source/textures, here 
 editor's drawn ones of the same names. As those, the picture is 2.4 m each way: along the kerb it goes round, across it
 lie the pavers and then, in its last 15 cm, their concrete edge, which stays the editor's.
 
+Here also GrassPavers.png and GrassPavers_nm.png: the pavers alone, going round both ways, for a paved field of them (the
+one inside the hairpin).
+
 The photo's lattice is found hole by hole and straightened, its light evened, and the litter in its holes taken out.
 Columns of it a block wide, as they are, upside down and mirrored, are laid side by side, seven to the picture, each
 joined to the next along the line where the two differ least. The photo is kept locally only.
@@ -168,10 +171,12 @@ def stood(a):
     return a.transpose(1, 0, 2)
 
 
-def pavers(a, has, start, row):
-    """The pavers' part of the picture: the columns of blocks side by side, going round, ROWS rows of holes high."""
+def pavers(a, has, start, row, rows=ROWS, round_too=False):
+    """The pavers' part of the picture: the columns of blocks side by side, going round, `rows` rows of holes high (round_too:
+    going round that way too)."""
     lap = PX // 3
-    high = int(round(ROWS * row))
+    over = int(round(2 * row)) if round_too else 0
+    high = int(round(rows * row)) + over
     even = int(-start[1]) % 2
     cols = []
     for from_, mirrored, turned in COLUMNS:
@@ -192,16 +197,31 @@ def pavers(a, has, start, row):
         if turned:
             c = c[::-1]
         # (too short: on, from its other end)
-        over = int(round(2 * row))
+        two = int(round(2 * row))
         part = c
         while len(c) < high + 2:
-            c = stood(joined(stood(c), stood(part), over))
+            c = stood(joined(stood(c), stood(part), two))
         cols.append(c[:high])
     out = cols[0]
     for c in cols[1:]:
         out = joined(out, c, lap)
-    # (going round: its last columns over its first)
-    return joined(out[:, -lap:], out, lap)[:, :-lap]
+    # (going round: its last columns over its first, and so its last rows)
+    out = joined(out[:, -lap:], out, lap)[:, :-lap]
+    return stood(joined(stood(out[-over:]), stood(out), over))[:-over] if over else out
+
+
+def sized(a, wide, high):
+    return np.asarray(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).resize((wide, high), Image.LANCZOS), np.float32)
+
+
+def bumps_of(top):
+    """The pavers' bumps from their picture: the blocks' tops, the holes' earth under them, the grass up out of it."""
+    lit = light_of(top)
+    fine = np.clip((lit - ndimage.gaussian_filter(lit, 6)) / 60, -1, 1)
+    grass = ndimage.gaussian_filter(np.clip((top[..., 1] - top[..., 2] - 25) / 25, 0, 1), 3)
+    up = ndimage.gaussian_filter(np.clip((blockness(top) - 0.25) / 0.4, 0, 1), 2)
+    height = DEEP * np.maximum(up, 0.75 * grass) + 0.0012 * fine * (1 + 2 * grass)
+    return normals(height, TILE / SIZE) * 127.5 + 127.5
 
 
 def normals(h, m):
@@ -224,22 +244,21 @@ def main(library, tracks):
     a = a * CONCRETE / np.maximum(np.stack(wide, -1) / np.maximum(under, 1e-3)[..., None], 40)
     top = pavers(a, has, start, row)
     whole = int(round(SIZE * (TILE - EDGE) / TILE))
-    top = np.asarray(Image.fromarray(np.clip(top, 0, 255).astype(np.uint8)).resize((SIZE, whole), Image.LANCZOS), np.float32)
+    top = sized(top, SIZE, whole)
     colour = np.asarray(Image.open(os.path.join(library, "KerbPavers.png")).convert("RGB"), np.float32).copy()
     bumps = np.asarray(Image.open(os.path.join(library, "KerbPavers_nm.png")).convert("RGB"), np.float32).copy()
     colour[:whole] = top
-    # the bumps: the blocks' tops, the holes' earth under them, the grass up out of it
-    lit = light_of(top)
-    fine = np.clip((lit - ndimage.gaussian_filter(lit, 6)) / 60, -1, 1)
-    grass = ndimage.gaussian_filter(np.clip((top[..., 1] - top[..., 2] - 25) / 25, 0, 1), 3)
-    up = ndimage.gaussian_filter(np.clip((blockness(top) - 0.25) / 0.4, 0, 1), 2)
-    height = DEEP * np.maximum(up, 0.75 * grass) + 0.0012 * fine * (1 + 2 * grass)
-    bumps[:whole - 2] = (normals(height, TILE / SIZE) * 127.5 + 127.5)[:whole - 2]
+    bumps[:whole - 2] = bumps_of(top)[:whole - 2]
     for track in [ROOT, *tracks]:
         to = os.path.join(track, "source", "textures")
         for name, p in (("KerbPavers.png", colour), ("KerbPavers_nm.png", bumps)):
             Image.fromarray(np.clip(p + 0.5, 0, 255).astype(np.uint8)).save(os.path.join(to, name))
         print("KerbPavers.png, KerbPavers_nm.png in", os.path.normpath(to))
+    # the pavers alone, as many whole rows as the picture's metres hold
+    field = sized(pavers(a, has, start, row, 2 * int(round(ROWS * TILE / (TILE - EDGE) / 2)), True), SIZE, SIZE)
+    for name, p in (("GrassPavers.png", field), ("GrassPavers_nm.png", bumps_of(field))):
+        Image.fromarray(np.clip(p + 0.5, 0, 255).astype(np.uint8)).save(os.path.join(ROOT, "source", "textures", name))
+    print("GrassPavers.png, GrassPavers_nm.png here")
 
 
 if __name__ == "__main__":

@@ -322,6 +322,139 @@
    "roughness": "scan_pavers_rough.png",
    "covers_grass": true
   },
+  "Grass Pavers": {
+   "colour": "GrassPavers.png",
+   "normal": "GrassPavers_nm.png",
+   "alpha": "opaque",
+   "targets": {
+    "ac": {
+     "shader": "ksMultilayer_fresnel_nm",
+     "blend": 0,
+     "alpha_tested": 0,
+     "depth_mode": 0,
+     "props": [
+      [
+       "ksAmbient",
+       0.20000000298023224
+      ],
+      [
+       "ksDiffuse",
+       0.20000000298023224
+      ],
+      [
+       "ksSpecular",
+       0.10000000149011612
+      ],
+      [
+       "ksSpecularEXP",
+       6.0
+      ],
+      [
+       "ksEmissive",
+       0.0
+      ],
+      [
+       "ksAlphaRef",
+       0.5
+      ],
+      [
+       "multR",
+       0.5
+      ],
+      [
+       "multG",
+       0.5
+      ],
+      [
+       "multB",
+       0.5
+      ],
+      [
+       "multA",
+       0.5
+      ],
+      [
+       "magicMult",
+       2
+      ],
+      [
+       "fresnelC",
+       0
+      ],
+      [
+       "fresnelEXP",
+       5
+      ],
+      [
+       "fresnelMaxLevel",
+       0
+      ],
+      [
+       "tarmacSpecularMultiplier",
+       0
+      ],
+      [
+       "detailNMMult",
+       1
+      ]
+     ],
+     "textures": [
+      [
+       "txDiffuse",
+       0,
+       "GrassPavers.dds"
+      ],
+      [
+       "txMask",
+       1,
+       "KerbMask.png"
+      ],
+      [
+       "txDetailR",
+       2,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailG",
+       3,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailB",
+       4,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailA",
+       5,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailNM",
+       21,
+       "GrassPavers_nm.dds"
+      ]
+     ],
+     "night": {
+      "ksDiffuse": [
+       0.45,
+       0.2
+      ],
+      "ksAmbient": [
+       0.3,
+       0.2
+      ]
+     },
+     "rest": {
+      "multA": "0000003f0000003f00000000000000000000000000000000000000000000000000000000",
+      "detailNMMult": "0000803f0000803f00000000000000000000000000000000000000000000000000000000"
+     }
+    }
+   },
+   "metres": 2.4,
+   "surface": "kerb",
+   "covers_grass": true
+  },
   "KerbRamp": {
    "colour": "kerb_ramp.png",
    "normal": "kerb_ramp_nm.png",
@@ -1279,6 +1412,14 @@
   "kerb_round.png": {
    "ac": "DXT1",
    "normal": false
+  },
+  "GrassPavers.png": {
+   "ac": "DXT1",
+   "normal": false
+  },
+  "GrassPavers_nm.png": {
+   "ac": "DXT5",
+   "normal": true
   },
   "scan_pavers.png": {
    "ac": "DXT1",
