@@ -9,9 +9,9 @@ office and the judges' cabin where they are, and the city's streets round it. Do
 
 ## Video
 
-[![Techspeed Kart 0.3.1 at Techspeed Farroupilha 0.1.0](https://img.youtube.com/vi/hXWJ3NdoS2M/hqdefault.jpg)](https://youtu.be/hXWJ3NdoS2M)
+[![Techspeed Farroupilha 0.2.1 - Christmas race](https://img.youtube.com/vi/hhvwLxURnps/hqdefault.jpg)](https://youtu.be/hhvwLxURnps)
 
-The Techspeed Kart 0.3.1 at Techspeed Farroupilha 0.1.0, [on YouTube](https://youtu.be/hXWJ3NdoS2M).
+A Christmas race of 10 karts at Techspeed Farroupilha 0.2.1 in Assetto Corsa, [on YouTube](https://youtu.be/hhvwLxURnps).
 
 ## Renders
 

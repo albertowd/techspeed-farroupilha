@@ -10,7 +10,7 @@ The kart track of the Farroupilha Kart Clube in Farroupilha, Brazil, built for g
 
 [SCREENSHOT: ../docs/renders/1-overview.jpg]
 
-[MEDIA=youtube]hXWJ3NdoS2M[/MEDIA]
+[MEDIA=youtube]hhvwLxURnps[/MEDIA]
 
 [HEADING=2]Layouts[/HEADING]
 
